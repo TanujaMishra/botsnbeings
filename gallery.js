@@ -34,6 +34,15 @@
     if (e.target === modal) closeModal();
   });
 
+  // Phone carousel arrows: scroll one image at a time
+  const strip = document.getElementById('utopiaGallery');
+  function scrollStrip(dir) {
+    const step = images[0] ? images[0].getBoundingClientRect().width + 12 : strip.clientWidth;
+    strip.scrollBy({ left: dir * step, behavior: 'smooth' });
+  }
+  document.getElementById('galleryPrev').addEventListener('click', () => scrollStrip(-1));
+  document.getElementById('galleryNext').addEventListener('click', () => scrollStrip(1));
+
   document.addEventListener('keydown', e => {
     if (!modal.classList.contains('show')) return;
     if (e.key === 'Escape') closeModal();
