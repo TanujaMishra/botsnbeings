@@ -402,8 +402,22 @@ p {
 }
 
 .footer {
-  height: 100px;
   background: url('images/background.png') no-repeat center center/cover;
+  padding: 32px 20px;
+  text-align: center;
+  font-size: 0.95em;
+}
+
+.footer p {
+  margin: 0.25em 0;
+}
+
+.footer .footer-university {
+  font-weight: 600;
+}
+
+.footer a {
+  color: #1C1C1E;
 }
 
 /* ---------- Fit the whole page on phones and narrow screens ---------- */
