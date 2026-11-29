@@ -403,21 +403,43 @@ p {
 
 .footer {
   background: url('images/background.png') no-repeat center center/cover;
-  padding: 32px 20px;
+  margin-top: 40px;
+  padding: 64px 24px;
   text-align: center;
-  font-size: 0.95em;
+}
+
+.footer-inner {
+  max-width: 640px;
+  margin: 0 auto;
 }
 
 .footer p {
-  margin: 0.25em 0;
+  margin: 0;
+  line-height: 1.6;
 }
 
 .footer .footer-university {
+  font-size: 1.1em;
   font-weight: 600;
+  letter-spacing: 0.01em;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(28, 28, 30, 0.2);
+}
+
+.footer .footer-funding {
+  font-size: 0.95em;
 }
 
 .footer a {
   color: #1C1C1E;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .footer {
+    padding: 48px 20px;
+  }
 }
 
 /* ---------- Fit the whole page on phones and narrow screens ---------- */
